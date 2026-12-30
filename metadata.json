@@ -1,0 +1,6 @@
+{
+  "name": "The Temptation Dabolim - 24x7 Complete Food Shop",
+  "description": "Modern 24x7 cafe and complete food shop in Dabolim, Goa serving all-day breakfast, burgers, rolls, Indian meals, shakes, coffee, and desserts for dine-in and takeaway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
